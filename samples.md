@@ -1,4 +1,4 @@
-If you have not done so already, please have a look at the [basics](basics.md) page.
+If you have not done so already, please have a look at the [basics](basics) page.
 
 ## Enumerable code samples
 

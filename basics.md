@@ -58,4 +58,4 @@ return arbitrary complex objects. The Enumerable trait will work with any yielde
 
 That's actually everything you need to set up yourself, the Enumerable trait will now *magically*
 give your object the power of a "real" collection object. In order to se what you can do with an
-Enumerable object, please have a look at the [code samples](samples.md).
+Enumerable object, please have a look at the [code samples](samples).

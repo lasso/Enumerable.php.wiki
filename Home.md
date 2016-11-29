@@ -1,4 +1,4 @@
 Welcome to the Enumerable.php wiki! Here you will find documentation and code samples for Enumerable.php.
 
-* [Read about how to turn any class into an Enumerable](basics.md)
+* [Read about how to turn any class into an Enumerable](basics)
 * See some code examples demonstrating Enumerable methods
