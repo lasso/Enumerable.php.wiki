@@ -7,7 +7,7 @@ All code samples below will use the same Enumerable class
 ```php
 use Lasso3000\Enumerable;
 
-class MyEnumerable
+class MyEnumerable {
     use Enumerable;
 
     protected function __each()
@@ -16,7 +16,7 @@ class MyEnumerable
         yield 'SECOND';
         yield 'THIRD';
     }
-end
+}
 ```
 
 ### Example 1: Use _each_ to run a callback against every element

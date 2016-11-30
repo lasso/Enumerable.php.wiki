@@ -39,7 +39,7 @@ traversal order by just changing your implementation of __each.
 ```php
 use Lasso3000\Enumerable;
 
-class MyEnumerable
+class MyEnumerable {
     use Enumerable;
 
     protected function __each()
@@ -50,7 +50,7 @@ class MyEnumerable
     }
 
     // ...rest of class definition goes here
-end
+}
 ```
 
 Please note that you can yield **anything**. You are not limited to simple data types, you may
