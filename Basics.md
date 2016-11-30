@@ -20,11 +20,11 @@ Any class can be an Enumerable. The first thing you need to do is to use the Enu
 ```php
 use Lasso3000\Enumerable;
 
-class MyEnumerable
+class MyEnumerable {
     use Enumerable;
 
     // ...rest of class definition goes here
-end
+}
 ```
 
 ### Implement the __each method
