@@ -25,7 +25,7 @@ end
 $myEnum = new MyEnumerable();
 
 // You can use a built-in function
-$myEnum->each('var_dump')
+$myEnum->each('var_dump');
 
 // Prints string(5) "FIRST" string(6)\n"SECOND" string(5)\n"THIRD"\n on the console
 
@@ -35,7 +35,7 @@ $myEnum->each(
     {
         echo strrev($elem);
     }
-)
+);
 
 // Prints TSRIFDNOCESDRIHT on the the console
 ```
@@ -69,7 +69,7 @@ $enumArray = $myEnum->findAll(function($elem) { return strlen($elem) < 6; });
 // Returns an EnumerableArray containing 'FIRST' and 'THIRD'
 ```
 
-Exammple 4: Use _reject_ to return all elements **not** matching a criteria
+### Exammple 4: Use _reject_ to return all elements **not** matching a criteria
 
 ```php
 $myEnum = new MyEnumerable();
