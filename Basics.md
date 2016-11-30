@@ -56,6 +56,30 @@ end
 Please note that you can yield **anything**. You are not limited to simple data types, you may
 return arbitrary complex objects. The Enumerable trait will work with any yielded value.
 
+## The EnumerableArray class
+
+Some Enumerable methods will return a "list" of items. In order to make this "list" an Enumerable
+(so that you can chain method calls) the list will be an instance of the EnumerableArray class.
+The EnumerableArray is a simple wrapper around an ordinary array, but since it uses the Enumerable
+trait you can call more Enumerable methods on it. For instance:
+
+```php
+$myEnum = new MyEnumerable();
+
+$myEnum->map('strtolower')
+    ->map('strrev')
+    ->each(function($elem) { echo "{$elem}\n"; });
+
+// will print
+// tsrif
+// dnoces
+// driht
+// on the console
+```
+
+To get the underlying array, you can call EnumerableArray#toArray. That method will return an ordinary array,
+not an object.
+
 That's actually everything you need to set up yourself, the Enumerable trait will now *magically*
 give your object the power of a "real" collection object. In order to se what you can do with an
-Enumerable object, please have a look at the [code samples](samples).
+Enumerable object, please have a look at the [code samples](Samples).
